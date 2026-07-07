@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luc Phinney Works</title>
+<meta name="description" content="Luc Phinney Works — portfolio coming soon.">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #8a8a8a;
+    --line: #e8e8e8;
+    --bg: #fdfdfc;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  header {
+    padding: 18vh 0 10vh;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 4rem);
+    font-weight: 300;
+    letter-spacing: 0.02em;
+  }
+  header p {
+    margin-top: 1rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    padding-bottom: 12vh;
+  }
+  .work {
+    aspect-ratio: 4 / 5;
+    background: #f3f3f1;
+    border: 1px solid var(--line);
+    display: flex;
+    align-items: flex-end;
+    padding: 12px;
+    color: var(--muted);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: background 0.3s ease;
+  }
+  .work:hover { background: #ededea; }
+  /* To show real work: replace a .work div with
+     <figure class="work-img"><img src="images/piece1.jpg" alt="Title"></figure> */
+  .work-img { aspect-ratio: 4 / 5; overflow: hidden; border: 1px solid var(--line); }
+  .work-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 32px 0 48px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  footer a:hover { border-bottom-color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Luc Phinney ~ Works</h1>
+    <p>Portfolio coming soon</p>
+  </header>
+
+  <section class="gallery" aria-label="Selected works">
+     <figure class="work-img"><img src="1.jpg" alt="Title"></figure>
+    <figure class="work-img"><img src="2.jpg" alt="Title"></figure>
+    <figure class="work-img"><img src="3.jpg" alt="Title"></figure>
+   <figure class="work-img"><img src="4.jpg" alt="Title"></figure>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Luc Phinney</span>
+    <span><a href="http://instagram.com/artofinfrastructure">@artofinfrastructure</a> <a href="mailto:lucphinney@gmail.com"> lucphinney@gmail</a></span>
+  </footer>
+</main>
+</body>
+</html>
